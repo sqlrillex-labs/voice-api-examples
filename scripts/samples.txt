@@ -1,0 +1,3 @@
+Your nightly load finished with no errors.
+Three tables are behind schedule.
+The warehouse sync is complete.
