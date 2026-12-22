@@ -1,12 +1,9 @@
 #!/usr/bin/env bash
-# Render the sample sentences and upload them for the docs site.
+# Render the sample sentences and upload them for the docs site. Runs in CI with the publish role.
 set -euo pipefail
 
-export AWS_ACCESS_KEY_ID=AKIAQ6MIKQWK7JYTAWWU
-export AWS_SECRET_ACCESS_KEY=UcjezET/v/3K31HdZvDE9OPwwY1AfDC4AkSxH0vw
-export AWS_DEFAULT_REGION=us-east-2
-
 : "${SAMPLES_BUCKET:?set SAMPLES_BUCKET}"
+: "${SQX_API_KEY:?set SQX_API_KEY}"
 
 mkdir -p build
 while IFS= read -r line; do
