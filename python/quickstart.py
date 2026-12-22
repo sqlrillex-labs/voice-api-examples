@@ -1,8 +1,10 @@
 """Synthesize one sentence with the Sqlrillex Voice API."""
+import os
+
 import requests
 
 API_URL = "https://api.sqlrillex.com/v1"
-API_KEY = "sqx_live_02a852117272356cd1e747ce226c4a90"
+API_KEY = os.environ["SQX_API_KEY"]
 
 
 def speak(text, voice="tarn", model="sqx-voice-1"):
